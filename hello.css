@@ -1,0 +1,130 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: rgba(105, 62, 246, 0.468);
+}
+.cont1{
+    width: 95%;
+    background-color: white;
+    height: 100px;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border: 2px solid ba;
+}
+.cont1 input{
+    width: 85%;
+    border: 1px solid grey;
+    height: 50px;
+border-radius: 10px;
+}
+.cont1 button{
+    padding: 17px 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(81, 81, 204);
+    color: white;
+}
+.box{
+    width: 400px;
+    height: 200px;
+    background-color: white;
+    border-radius: 10px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid blue;
+    box-shadow: 0px 0px 10px;
+}
+.contener{
+    width: 95%;
+    margin: 20px auto;
+     display: flex;
+     gap: 20px;
+     flex-wrap: wrap;
+}
+.action{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 20px;
+    align-items: center;
+}
+.action1{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.icon{
+    border: 2px solid blue;
+    font-size: 30px;
+    background-color: #4980d851;
+    padding: 1px 5px;
+    border-radius: 10px;
+}
+.dist{
+    font-size: 13px;
+    padding: 20px;
+}
+.status{
+    padding: 20px;
+    width: 50px;
+    height: 20px;
+    background-color: rgba(127, 255, 212, 0.251);
+    border-radius: 20px;
+    border: 2px solid green;
+}
+.editmodal{
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 100px auto;
+    border: none;
+    background-color: rgba(72, 109, 210, 0.428);
+    border-radius: 10px;
+    border: 2px solid blue;
+}
+.editmodal input{
+    width: 100%;
+    height: 30px;       
+    margin: 10px 0;
+}
+.editmodal select{
+    width: 100%;
+    height: 30px;   
+    margin: 10px 0; 
+}
+.editmodal button{
+    width: 100%;
+    height: 30px;
+    margin-bottom: 10px;
+    background-color: #42bee4;  
+}
+.addmodal{
+    width: 300px;
+    height: 250px;
+    padding: 20px;
+    margin: 100px auto;
+    border: none;
+    background-color: rgba(72, 109, 210, 0.428);
+    border-radius: 10px;
+    border: 3px solid blue;
+}
+.addmodal input{
+    width: 100%;
+    height: 30px;       
+    margin: 10px 0;
+}
+.addmodal select{
+    width: 100%;
+    height: 30px;   
+    margin: 10px 0; 
+}
+.addmodal button{
+    width: 100%;
+    height: 30px;
+    margin-bottom: 10px;
+    background-color: #42bee4;  
+}
